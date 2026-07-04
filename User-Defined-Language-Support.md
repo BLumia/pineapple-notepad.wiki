@@ -17,10 +17,13 @@ Note that not all KSyntaxHighlighting features are supported for now. At the tim
 - `bold`
 - `italic`
 - `underline`
+- Region-based folding
 
-The following KSyntaxHighlighting features are not supported:
+The following KSyntaxHighlighting features are currently not supported, some of them might be supported in future updates:
 
 - `text-color` for `custom-styles`
-- `strike-through`
 - `background-color`
-- `selected-text-color`
+- `selected-text-color`, `selected-background-color`
+- `strike-through`
+- Indentation-based folding
+- Spell checking information
