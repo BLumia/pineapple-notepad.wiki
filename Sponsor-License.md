@@ -9,7 +9,7 @@ To get the sponsor license, you needs to become a (at least tier 0) sponsor. Ple
 If you made a donation via itch.io or Afdian after the 1.0.0 public release, the platform will send you a redeem code so you can redeem your sponsor license after purchase. Please use that code for the next step.
 
 > [!NOTE]
-> If you already made a donation before the 1.0.0 public release, the author probably already try to reach you out via Email or direct message on the platform you made your donation. Please check your email or DM and see if there are related messages that contains the redeem code. If not, please contact the author via email (email address can be found within the application's About dialog) or other method so you can get your redeem code.
+> If you already made a donation before the 1.0.0 public release, the author probably already try to reach you out via Email or direct message on the platform you made your donation. Please check your email or DM and see if there are related messages that contains the redeem code. If not, please contact the author (see "Need Help?" section) so you can get your redeem code.
 
 The redeem code looks like: `ABCDE-FGHIJ-KLMNO`.
 
@@ -43,6 +43,14 @@ Then, go the the "I'm a Sponsor" tab, and click the "Import License File..." but
 
 > [!NOTE]
 > The above screenshot only intended to show you the tab/button location. Copywriting (text it shows) might be difference when you open that dialog.
+
+## List of Sponsor Features
+
+- Color Editor for existing themes
+
+## Need Help?
+
+Please reach out to us via email (email address can be found within the application's About dialog) or by creating an Issue in this GitHub repository if you need any help.
 
 ## Sidenotes
 
