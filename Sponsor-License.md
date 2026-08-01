@@ -8,6 +8,8 @@ To get the sponsor license, you needs to become a (at least tier 0) sponsor. Ple
 
 If you made a donation via itch.io or Afdian after the 1.0.0 public release, the platform will send you a redeem code so you can redeem your sponsor license after purchase. Please use that code for the next step.
 
+At the time of writing, if you made a donation via Ko-fi, you will need to wait for the developer to send you the redeem code manually, which will usually take less than a day. Please contact the author if it's not the case and sorry for the inconvenient.
+
 > [!NOTE]
 > If you already made a donation before the 1.0.0 public release, the author probably already try to reach you out via Email or direct message on the platform you made your donation. Please check your email or DM and see if there are related messages that contains the redeem code. If not, please contact the author (see "Need Help?" section) so you can get your redeem code.
 
