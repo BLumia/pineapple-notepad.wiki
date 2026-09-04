@@ -31,7 +31,7 @@ The following KSyntaxHighlighting features are currently not supported, some of 
 - `background-color`
 - `selected-text-color`, `selected-background-color`
 - `strike-through`
-- Spell checking information
+- Spell checking information (preserved but not used, since 0.9.1)
 
 ## Lexilla-based UDL
 
@@ -42,4 +42,4 @@ Note that beside adding your UDL that way, you can also modify built-in Lexilla-
 <img height="600" alt="image" src="https://github.com/user-attachments/assets/35f0bd1a-253b-4e37-9d6d-9054cfd91fe7" />
 
 > [!NOTE]
-> Technically KSyntaxHighlighting-based UDL is also Lexilla-based (we created an adaptor lexer for Lexilla to make use of KSyntaxHighlighting), we won't allow you modify KSyntaxHighlighting-based languages. Thus you won't see any KSyntaxHighlighting-based languages in the "Manage Languages..." dialog. For KSyntaxHighlighting-based UDL, please consider the XML files are the only source of trust.
+> Technically KSyntaxHighlighting-based UDL is also Lexilla-based (we created an adaptor lexer for Lexilla to make use of KSyntaxHighlighting), but we won't allow you modify KSyntaxHighlighting-based languages, thus you won't see any KSyntaxHighlighting-based languages in the "Manage Languages..." dialog. For KSyntaxHighlighting-based UDL, please consider the XML files are the only source of trust.
