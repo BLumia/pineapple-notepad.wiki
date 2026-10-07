@@ -24,6 +24,7 @@ Note that not all KSyntaxHighlighting features are supported for now. At the tim
 - `underline`
 - Region-based folding
 - Indentation-based folding (since 1.0.0-beta1)
+- Spell checking (since 1.3.1)
 
 The following KSyntaxHighlighting features are currently not supported, some of them might be supported in future updates:
 
@@ -31,7 +32,6 @@ The following KSyntaxHighlighting features are currently not supported, some of 
 - `background-color`
 - `selected-text-color`, `selected-background-color`
 - `strike-through`
-- Spell checking information (preserved but not used, since 0.9.1)
 
 ## Lexilla-based UDL
 
