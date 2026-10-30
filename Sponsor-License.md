@@ -1,4 +1,4 @@
-As a token of gratitude to our sponsors, sponsors will be able to receive a sponsor license and unlock some nice-to-have features for Pineapple Notepad before this project reaches its open-source sponsorship goals. You can learn more about how to become a sponsor [here](https://pineapple-notepad.blumia.net/sponsor). This Wiki page will cover about the usage of the sponsors license.
+As a token of gratitude to our sponsors, sponsors will be able to receive a sponsor license and unlock some nice-to-have features for Pineapple Notepad if they are using the non-sponsor-edition version of Pineapple Notepad. You can learn more about how to become a sponsor [here](https://pineapple-notepad.blumia.net/sponsor). This Wiki page will cover about the usage of the sponsors license.
 
 ## Get the Sponsor License File
 
@@ -49,6 +49,7 @@ Then, go the the "I'm a Sponsor" tab, and click the "Import License File..." but
 ## List of Sponsor Features
 
 - Color Editor for existing themes
+- Customizable editor context menu
 
 ## Need Help?
 
@@ -56,6 +57,6 @@ Please reach out to us via email (email address can be found within the applicat
 
 ## Sidenotes
 
-* Tier 1 and tier 2 sponsors can also download the Sponsor Edition of the application from itch.io, which doesn't need a Sponsor License to unlock the sponsor features.
+* Sponsors can also download the Sponsor Edition of the application from itch.io, which doesn't need a Sponsor License to unlock the sponsor features.
 * You can still "activate" your license in the Sponsor Edition of the application as well, while it does mostly nothing.
 * You can use your license file on any devices as long as you own that device. You shall not share your license to other person.
